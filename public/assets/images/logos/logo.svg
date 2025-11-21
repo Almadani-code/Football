@@ -1,0 +1,18 @@
+<svg width="250" height="70" viewBox="0 0 250 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .text-style {
+      font: bold 48px 'Segoe UI', Arial, sans-serif;
+      fill: #0A0A0A;
+      letter-spacing: -1px;
+    }
+    .accent-ball {
+      fill: #3240a8ff; /* Warna aksen oranye/merah */
+    }
+  </style>
+  
+  <text x="125" y="40" class="text-style" text-anchor="middle" dominant-baseline="central">FOOTBALL</text>
+  
+  <rect x="55" y="55" width="140" height="4" rx="2" fill="#0A0A0A"/>
+  
+  <circle cx="125" cy="57" r="8" class="accent-ball"/>
+</svg>
